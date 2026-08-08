@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的电子宠物</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+  <h1 id="petName">小蛋蛋的成长日记</h1>
+  <div class="sub" id="stageLabel">阶段：蛋</div>
+  <div class="top-stats">
+    <span>年龄 <b id="ageVal">0</b></span>
+    <span>陪伴积分 <b id="scoreVal">0</b></span>
+  </div>
+
+  <div class="stage-box" id="stageBox"></div>
+  <div class="mood" id="moodText">正在孵化中…</div>
+
+  <div class="bars">
+    <div class="bar-row"><span class="label">🍖 饱食</span><div class="bar-track"><div class="bar-fill fill-fullness" id="barFullness"></div></div></div>
+    <div class="bar-row"><span class="label">😊 心情</span><div class="bar-track"><div class="bar-fill fill-happiness" id="barHappiness"></div></div></div>
+    <div class="bar-row"><span class="label">🛁 清洁</span><div class="bar-track"><div class="bar-fill fill-clean" id="barClean"></div></div></div>
+    <div class="bar-row"><span class="label">⚡ 精力</span><div class="bar-track"><div class="bar-fill fill-energy" id="barEnergy"></div></div></div>
+  </div>
+
+  <div class="actions">
+    <button id="btnFeed"><span class="icon">🍖</span>喂食</button>
+    <button id="btnPlay"><span class="icon">🎾</span>玩耍</button>
+    <button id="btnBathe"><span class="icon">🛁</span>洗澡</button>
+    <button id="btnSleep"><span class="icon">😴</span>睡觉</button>
+  </div>
+
+  <button class="reset" id="btnReset">重新开始养一只新宠物</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
